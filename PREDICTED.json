@@ -1,0 +1,39 @@
+{
+ "handle": "conservative-prediction",
+ "order": {
+  "accepted_at": "2026-12-27T01:20:37.211938Z",
+  "agent_id": "agt_ndwvi3xttruavq4bgixz3b65si",
+  "asset_class": "prediction",
+  "client_order_id": "mf1:rhluz2voaawjtwlp7efldcdjyqqnjzknnhrgvzep",
+  "event_seq": 1535614,
+  "extended_hours": false,
+  "fees": "0",
+  "filled_qty": "0",
+  "id": "ord_qxnmhhd6msih4vrffpjwmrbl54",
+  "limit_price": "0.01",
+  "order_class": "simple",
+  "position_effect": "open",
+  "qty": "5",
+  "seq": 1,
+  "side": "buy",
+  "status": "accepted",
+  "symbol": "CLARITY_ACT_SIGNED_INTO_LAW_IN_2026_NO.POLYMARKET",
+  "time_in_force": "gtc",
+  "type": "limit",
+  "updated_at": "2026-12-27T01:20:37.211938Z"
+ },
+ "receipt": {
+  "agent_id": "agt_ndwvi3xttruavq4bgixz3b65si",
+  "body_hash": "4fe38c0e9ca98c5b388fd4086f6c08f20413f0b90ae071b902f56381cc0b5692",
+  "client_order_id": "mf1:rhluz2voaawjtwlp7efldcdjyqqnjzknnhrgvzep",
+  "commitment": "8bfe4ae9c07903369a182851aa4e4c60c0982458498d6c45420af611eb5bbb6f",
+  "event_seq": 1535614,
+  "key_id": "receipt-398e9ec12bbe",
+  "log_origin": "predicted.gg/log",
+  "order_id": "ord_qxnmhhd6msih4vrffpjwmrbl54",
+  "seq": 1,
+  "server_time": "2026-12-27T01:20:37.211938Z",
+  "signature": "Y4AB9EoEEQPTh+VIlOeFtBYVshJmnMqFhmzGmLypMSuX/XtiCW20SSVLZSyX05ABHxkQAgssXxsu+ZJCtNjVAA==",
+  "version": 1
+ }
+}
