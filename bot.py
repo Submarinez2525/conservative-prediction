@@ -192,7 +192,7 @@ class Venue:
         except Exception:
             pass
         out, cursor = [], None
-        for _ in range(10):
+        for _ in range(4):
             url = f"{BASE}/v1/instruments?asset_class=prediction&limit=500"
             if cursor:
                 url += f"&cursor={cursor}"
