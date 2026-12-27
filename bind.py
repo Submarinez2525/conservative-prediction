@@ -74,17 +74,13 @@ def main():
     if missing:
         print(f"missing env: {', '.join(missing)}")
         return 2
-    symbol = os.environ.get("PREDICTED_BIND_SYMBOL") or find_market(key)
-    if not symbol:
-        print("no tradable prediction market found; set PREDICTED_BIND_SYMBOL")
-        return 1
+    symbol = "BTC-USD"  # starter bind pattern, never fills
     coid = nonce(account_id, agent_id)
     # Far-below-touch resting limit: buy 5 contracts (min_qty) at 0.01, never fills
     # unless the contract is already near worthless (max cost 1 cent).
-    body = {"client_order_id": coid, "symbol": symbol,
-            "asset_class": "prediction", "side": "buy", "qty": "5",
-            "type": "limit", "limit_price": "0.01", "time_in_force": "gtc",
-            "position_effect": "open"}
+    body = {"client_order_id": coid, "symbol": "BTC-USD",
+            "asset_class": "crypto", "side": "buy", "qty": "0.0001",
+            "type": "limit", "limit_price": "1", "time_in_force": "gtc"}
     data = req("POST", "/v1/orders", key, body)
     out = {"handle": handle, "order": data.get("order", body),
            "receipt": data.get("receipt")}
